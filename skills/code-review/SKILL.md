@@ -1,6 +1,7 @@
 ---
 name: code-review
 description: Review a change set for correctness, regressions, and maintainability. Use when asked to review code or a pull request.
+licene: MIT
 ---
 
 # Code review
