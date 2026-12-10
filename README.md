@@ -10,6 +10,16 @@ A private collection of example [agent skills](https://agentskills.io/) for GitH
 
 Use these as starting points: adapt each skill's description and instructions to your project, then commit it under `skills/`.
 
+## Custom agent examples
+
+The `.github/agents/` directory contains repository-level [GitHub Copilot custom agents](https://docs.github.com/en/copilot/reference/custom-agents-configuration):
+
+- **Code reviewer** (`code-reviewer.agent.md`): review changes without modifying files.
+- **Test author** (`test-author.agent.md`): add focused tests for requested behavior.
+- **Documentation editor** (`docs-editor.agent.md`): update documentation to match implemented behavior.
+
+Select an agent when assigning a task to Copilot, or copy and adapt its profile in another repository's `.github/agents/` directory. Agent profiles define a role and available tools; skills provide reusable instructions that an agent can apply to a task.
+
 ## Plugin examples
 
 The `plugins/` directory contains complete [Agent Plugins 1.0](https://agent-plugins.org/) examples:
