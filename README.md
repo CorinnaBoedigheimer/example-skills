@@ -26,8 +26,9 @@ The `plugins/` directory contains complete [Agent Plugins 1.0](https://agent-plu
 
 - **Review toolkit** (`plugins/review-toolkit/`): a portable plugin containing a code-review skill.
 - **Testing toolkit** (`plugins/testing-toolkit/`): a portable test-writing skill plus a Copilot-specific custom agent.
+- **Basic plugin** (`plugins/basic-plugin/`): a minimal plugin manifest without extensions.
 
-Each plugin has a root `plugin.json` manifest. Skills live in `skills/<skill-name>/SKILL.md`; Copilot-specific agents live in `com.github.copilot/agents/`.
+Each plugin has a root `plugin.json` manifest. Plugins that include Copilot-specific content register it under `extensions.com.github.copilot`; skills live in `skills/<skill-name>/SKILL.md`, and Copilot-specific agents live in `com.github.copilot/agents/`.
 
 To try a plugin with GitHub Copilot CLI, install it from the repository root, for example:
 

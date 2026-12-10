@@ -1,0 +1,8 @@
+{
+  "$schema": "https://agent-plugins.org/schemas/1.0.0/plugin.schema.json",
+  "name": "basic-plugin",
+  "description": "A minimal Agent Plugin with no extensions.",
+  "version": "1.0.0",
+  "license": "MIT",
+  "keywords": ["example", "minimal"]
+}

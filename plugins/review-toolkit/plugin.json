@@ -4,5 +4,10 @@
   "description": "A portable code review skill for focused, actionable findings.",
   "version": "1.0.2",
   "license": "MIT",
-  "keywords": ["code-review", "quality", "changes"]
+  "keywords": ["code-review", "quality", "changes"],
+  "extensions": {
+    "com.github.copilot": {
+      "skills": ["./skills/code-review"]
+    }
+  }
 }
