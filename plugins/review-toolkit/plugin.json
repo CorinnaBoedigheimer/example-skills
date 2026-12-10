@@ -1,0 +1,8 @@
+{
+  "$schema": "https://agent-plugins.org/schemas/1.0.0/plugin.schema.json",
+  "name": "review-toolkit",
+  "description": "A portable code review skill for focused, actionable findings.",
+  "version": "1.0.0",
+  "license": "MIT",
+  "keywords": ["code-review", "quality"]
+}

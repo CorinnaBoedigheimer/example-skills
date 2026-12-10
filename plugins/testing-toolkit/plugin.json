@@ -1,0 +1,8 @@
+{
+  "$schema": "https://agent-plugins.org/schemas/1.0.0/plugin.schema.json",
+  "name": "testing-toolkit",
+  "description": "A focused test-writing skill and Copilot test-authoring agent.",
+  "version": "1.0.0",
+  "license": "MIT",
+  "keywords": ["testing", "quality"]
+}
